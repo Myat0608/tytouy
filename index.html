@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0a0c" />
+  <meta name="description" content="Roman — 3D Artist focused on character animation, modeling and texturing." />
+  <title>Roman — 3D Artist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Roman home">ROMAN<span>®</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#work" data-i18n="navWork">WORK</a>
+      <a href="animations.html" data-i18n="navAnimations">ANIMATIONS</a>
+      <a href="#about" data-i18n="navAbout">ABOUT</a>
+      <a href="#contact" data-i18n="navContact">CONTACT</a>
+    </nav>
+    <a class="availability" href="#contact"><span class="status-dot"></span><span data-i18n="availability">AVAILABLE FOR PROJECTS</span></a>
+    <button class="language-toggle" type="button" aria-label="Switch language">RU</button>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-kicker"><span data-i18n="heroKicker">INDEPENDENT 3D ARTIST</span><span data-i18n="heroTools">BLENDER · CHARACTER ANIMATION</span></div>
+      <div class="hero-title-wrap">
+        <h1 data-i18n-html="heroTitle">Bringing<br><em>characters</em><br>to life.</h1>
+        <p class="hero-intro" data-i18n="heroIntro">I create character animation with a focus on mood, movement, and personality.</p>
+      </div>
+      <a class="hero-visual" href="#work" aria-label="Explore selected projects">
+        <!-- Replace assets/hero-loop.mp4 with your own short, seamless Blender render. -->
+        <video class="hero-video" autoplay muted loop playsinline preload="none" poster="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=2200&q=85" aria-label="Cinematic portfolio showreel">
+          <source src="assets/hero-loop.mp4" type="video/mp4">
+        </video>
+        <img class="hero-poster" src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=2200&q=85" alt="Temporary hero image; replace with your own render" />
+        <div class="hero-visual-shade"></div>
+        <div class="hero-caption"><span data-i18n="selectedWorks">SELECTED WORKS</span><span data-i18n="scrollExplore">SCROLL TO EXPLORE ↓</span></div>
+        <div class="hero-stamp">3D<br>ART<br>2026</div>
+      </a>
+      <div class="hero-bottom"><span data-i18n="remote">BASED IN — OPEN TO REMOTE WORK</span><span data-i18n="scrollDown">SCROLL DOWN TO EXPLORE <span class="arrow-down">↘</span></span></div>
+    </section>
+
+    <section id="work" class="work-section section-shell">
+      <div class="section-heading">
+        <div><span class="eyebrow" data-i18n="selectedEyebrow">01 / SELECTED WORK</span><h2 data-i18n-html="selectedTitle">Selected <em>projects.</em></h2></div>
+        <p data-i18n="selectedDesc">A selection of character animation studies and performances. Replace these demo projects with your own work.</p>
+      </div>
+      <div class="filters animation-only-label" role="group" aria-label="Project category">
+        <span class="filter active"><span data-i18n="characterAnimation">CHARACTER ANIMATION</span> <span>03</span></span>
+      </div>
+
+      <div class="project-grid animation-grid">
+        <article class="project-card project-wide" data-category="animation">
+          <button class="project-open" data-title="Character performance 01" data-title-ru="Анимация персонажа 01" data-category="Character animation" data-category-ru="Анимация персонажа" data-description="A character performance focused on timing, body mechanics, and expressive movement. Replace this description with details about your animation." data-description-ru="Анимационная сцена с акцентом на тайминг, механику тела и выразительность движений. Замените описание подробностями своей работы." data-media="assets/project-animation.mp4" aria-label="Open Character performance 01 project">
+            <div class="project-image">
+              <img class="project-poster" src="https://images.unsplash.com/photo-1535378620166-273708d44e4c?auto=format&fit=crop&w=1500&q=85" alt="Temporary preview image; replace with your character animation render" loading="lazy">
+              <video class="project-video" muted loop playsinline preload="none" poster="https://images.unsplash.com/photo-1535378620166-273708d44e4c?auto=format&fit=crop&w=1500&q=85" aria-label="Character animation preview"><source src="assets/project-animation.mp4" type="video/mp4"></video>
+              <span class="play-icon">↗</span><span class="project-number">01</span>
+            </div>
+            <div class="project-meta"><div><h3>Character performance 01</h3><p>Character animation · Blender</p></div><span class="project-year">2026</span></div>
+          </button>
+        </article>
+        <article class="project-card" data-category="animation">
+          <button class="project-open" data-title="Motion study 02" data-title-ru="Исследование движения 02" data-category="Character animation" data-category-ru="Анимация персонажа" data-description="A short movement study. Add a few words about the animation, acting, or technical challenge." data-description-ru="Короткое исследование движения. Здесь можно описать анимацию, актёрскую игру или техническую задачу." data-media="assets/project-motion.mp4" aria-label="Open Motion study 02 project">
+            <div class="project-image tall">
+              <img class="project-poster" src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1100&q=85" alt="Temporary preview image; replace with your animation render" loading="lazy">
+              <video class="project-video" muted loop playsinline preload="none" poster="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1100&q=85" aria-label="Motion study preview"><source src="assets/project-motion.mp4" type="video/mp4"></video>
+              <span class="play-icon">↗</span><span class="project-number">02</span>
+            </div>
+            <div class="project-meta"><div><h3>Motion study 02</h3><p>Animation · Timing</p></div><span class="project-year">2026</span></div>
+          </button>
+        </article>
+        <article class="project-card" data-category="animation">
+          <button class="project-open" data-title="Character acting 03" data-title-ru="Актёрская анимация 03" data-category="Character animation" data-category-ru="Анимация персонажа" data-description="A character acting shot with a focus on poses, timing, and personality. Replace this sample text with your project details." data-description-ru="Актёрская сцена с акцентом на позы, тайминг и характер персонажа. Замените этот текст описанием своего проекта." data-media="assets/project-character-03.mp4" aria-label="Open Character acting 03 project">
+            <div class="project-image tall">
+              <img class="project-poster" src="https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?auto=format&fit=crop&w=1100&q=85" alt="Temporary preview image; replace with your character animation render" loading="lazy">
+              <video class="project-video" muted loop playsinline preload="none" poster="https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?auto=format&fit=crop&w=1100&q=85" aria-label="Character acting preview"><source src="assets/project-character-03.mp4" type="video/mp4"></video>
+              <span class="play-icon">↗</span><span class="project-number">03</span>
+            </div>
+            <div class="project-meta"><div><h3>Character acting 03</h3><p>Character animation · Blender</p></div><span class="project-year">2026</span></div>
+          </button>
+        </article>
+      </div>
+      <p class="demo-note" data-i18n="demoNote">DEMO CONTENT — temporary reference images and sample media paths. Replace these with your own character animation clips.</p>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="section-shell about-layout">
+        <div><span class="eyebrow" data-i18n="aboutEyebrow">02 / ABOUT</span><h2 data-i18n-html="aboutTitle">Built in 3D.<br><em>Made to feel.</em></h2></div>
+        <div class="about-copy">
+          <p class="about-lead" data-i18n="aboutLead">I’m Roman, a 3D artist working in Blender, focused on character animation and visual storytelling.</p>
+          <p data-i18n="aboutText">I enjoy bringing characters to life through expressive movement, timing, and visual storytelling. I’m open to freelance animation projects and collaborations.</p>
+          <div class="skill-list"><span data-i18n="skill1">CHARACTER ANIMATION</span><span data-i18n="skill2">BODY MECHANICS</span><span data-i18n="skill3">ACTING & TIMING</span><span>BLENDER</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section section-shell">
+      <span class="eyebrow" data-i18n="contactEyebrow">03 / CONTACT</span>
+      <h2 data-i18n-html="contactTitle">Have a project<br>in <em>mind?</em></h2>
+      <p data-i18n="contactText">Tell me what you’re making. Let’s bring it to life.</p>
+      <!-- Replace the placeholder links below with your real contact details. -->
+      <a class="contact-link" href="mailto:your.email@example.com">YOUR.EMAIL@EXAMPLE.COM <span>↗</span></a>
+      <div class="social-links"><a href="#" aria-label="ArtStation profile">ARTSTATION ↗</a><a href="#" aria-label="YouTube profile">YOUTUBE ↗</a><a href="#" aria-label="Discord profile">DISCORD ↗</a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell"><a class="wordmark" href="#top">ROMAN<span>®</span></a><span data-i18n="footerText">DESIGNED & BUILT FOR CHARACTER ANIMATION</span><a href="#top" data-i18n="backTop">BACK TO TOP ↑</a></footer>
+
+  <dialog class="project-modal" aria-label="Project details">
+    <button class="modal-close" aria-label="Close project details" data-i18n-aria="modalClose">×</button>
+    <div class="modal-media"></div>
+    <div class="modal-info"><span class="eyebrow modal-category"></span><h2 class="modal-title"></h2><p class="modal-description"></p></div>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
